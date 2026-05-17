@@ -1,0 +1,70 @@
+damage_name,category,severity,estimated_cost_sar,notes,estimated_precision,estimated_recall
+Light surface scratch,Scratches & Paint Damage,Minor,150-400,Polish only,0.88,0.84
+Deep paint scratch,Scratches & Paint Damage,Minor-Moderate,400-1200,Sand + repaint,0.84,0.79
+Key scratch across panel,Scratches & Paint Damage,Moderate,900-2500,Multi-panel blending,0.82,0.76
+Paint chip,Scratches & Paint Damage,Minor,100-300,Spot repair,0.90,0.87
+Clear coat peeling,Scratches & Paint Damage,Moderate,700-2000,Repaint required,0.80,0.73
+Paint transfer/scuff,Scratches & Paint Damage,Minor,100-500,Often buffable,0.86,0.81
+Small door ding,Dent Damage,Minor,150-500,PDR possible,0.87,0.83
+Medium dent,Dent Damage,Moderate,500-1500,Fill + repaint,0.85,0.80
+Large panel dent,Dent Damage,Moderate-Severe,1200-3500,Panel reshaping,0.82,0.75
+Creased dent,Dent Damage,Severe,1800-4500,Hard to repair,0.76,0.68
+Hail damage,Dent Damage,Minor-Moderate,1000-8000,Depends on panel count,0.72,0.64
+Minor bumper scratch,Front Bumper Damage,Minor,300-800,Cosmetic,0.91,0.88
+Small bumper dent,Front Bumper Damage,Minor,500-1200,Localized impact,0.89,0.85
+Deep crack,Front Bumper Damage,Moderate,1200-2500,Plastic repair/replacement,0.93,0.89
+Broken clips/misalignment,Front Bumper Damage,Moderate,1500-3000,Mounting issues,0.81,0.72
+Sensor-integrated bumper damage,Front Bumper Damage,Moderate-Severe,2500-7000,ADAS involvement,0.73,0.65
+Full bumper replacement,Front Bumper Damage,Severe,3500-9000,Complete replacement,0.86,0.79
+Rear scuff,Rear Bumper Damage,Minor,300-900,Cosmetic,0.89,0.84
+Parking impact dent,Rear Bumper Damage,Moderate,800-2000,Parking collision,0.84,0.77
+Cracked rear bumper,Rear Bumper Damage,Moderate,1500-3500,Plastic damage,0.91,0.87
+Rear sensor damage,Rear Bumper Damage,Severe,2500-7000,Sensor replacement,0.72,0.64
+Tailgate alignment issue,Rear Bumper Damage,Severe,4000-12000,Structural alignment,0.69,0.58
+Small fender dent,Fender Damage,Minor,500-1200,Localized,0.86,0.82
+Fender scratch + dent,Fender Damage,Moderate,1000-2200,Bodywork + paint,0.83,0.77
+Fender replacement,Fender Damage,Moderate-Severe,1800-5000,Replacement panel,0.79,0.71
+Wheel arch deformation,Fender Damage,Severe,3000-7000,Structural concern,0.70,0.61
+Minor door scratch,Door Damage,Minor,300-700,Cosmetic,0.88,0.85
+Door dent,Door Damage,Moderate,800-2500,Repair + paint,0.84,0.79
+Deep side impact,Door Damage,Severe,3000-12000,Major impact,0.73,0.66
+Door replacement,Door Damage,Severe,4000-15000,Full replacement,0.78,0.70
+Electric door mechanism damage,Door Damage,Severe,2500-9000,Electronics affected,0.67,0.57
+Hood dent,Hood Damage,Minor-Moderate,700-1800,Localized,0.85,0.80
+Creased hood,Hood Damage,Moderate,1800-3500,Metal deformation,0.80,0.73
+Hood replacement,Hood Damage,Severe,3000-12000,Replacement,0.77,0.68
+Hood latch damage,Hood Damage,Severe,1200-4000,Safety issue,0.68,0.59
+Headlight scratch,Headlights & Taillights,Minor,150-500,Surface only,0.93,0.90
+Cracked headlight cover,Headlights & Taillights,Moderate,600-1800,Housing damage,0.92,0.88
+Halogen headlight replacement,Headlights & Taillights,Moderate,700-2000,Basic replacement,0.89,0.85
+LED headlight replacement,Headlights & Taillights,Severe,2500-12000,Premium parts,0.85,0.78
+Adaptive/Matrix headlight,Headlights & Taillights,Severe,6000-20000,Advanced lighting,0.70,0.60
+Taillight replacement,Headlights & Taillights,Moderate,600-3500,Rear lighting,0.90,0.86
+Windshield replacement,Windshield & Glass,Moderate,800-3500,Full glass,0.91,0.88
+ADAS windshield recalibration,Windshield & Glass,Severe,800-3000,Sensor calibration,0.69,0.58
+Electric mirror replacement,Side Mirrors,Moderate,1000-3500,Motorized mirror,0.84,0.79
+Camera-integrated mirror,Side Mirrors,Severe,2500-7000,ADAS camera,0.71,0.63
+Bent rim,Wheel & Tire Damage,Moderate,600-1800,Wheel repair,0.79,0.72
+Cracked alloy wheel,Wheel & Tire Damage,Severe,1200-3500,Replacement likely,0.75,0.67
+Suspension misalignment,Wheel & Tire Damage,Severe,1200-6000,Alignment + parts,0.62,0.50
+Shock absorber damage,Suspension Damage,Moderate,1000-3500,Suspension component,0.65,0.54
+Control arm damage,Suspension Damage,Moderate,1200-4500,Steering impact,0.63,0.52
+Steering rack damage,Suspension Damage,Severe,3500-12000,Major steering issue,0.58,0.46
+Minor frame pull,Structural / Chassis Damage,Severe,3000-7000,Frame alignment,0.60,0.49
+Chassis straightening,Structural / Chassis Damage,Severe,5000-15000,Structural repair,0.57,0.45
+Structural pillar damage,Structural / Chassis Damage,Severe,8000-25000,Safety concern,0.55,0.42
+Crumple zone damage,Structural / Chassis Damage,Severe,10000-40000,Major collision,0.53,0.40
+Frame replacement,Structural / Chassis Damage,Total Loss Risk,25000-70000,Possible write-off,0.50,0.38
+Radiator replacement,Engine Bay Damage,Moderate,1200-4500,Cooling system,0.66,0.57
+Cooling system repair,Engine Bay Damage,Moderate,800-3500,Leak or impact,0.64,0.55
+Engine mount damage,Engine Bay Damage,Severe,1500-5000,Mounting issue,0.58,0.47
+Oil leak after impact,Engine Bay Damage,Severe,1200-8000,Possible engine damage,0.55,0.43
+Engine replacement,Engine Bay Damage,Total Loss Risk,15000-70000,Major repair,0.49,0.35
+Single airbag deployment,Airbags & Safety Systems,Severe,3000-10000,Safety system,0.87,0.82
+Multiple airbags deployed,Airbags & Safety Systems,Severe,10000-30000,High repair cost,0.85,0.78
+Seatbelt pretensioner replacement,Airbags & Safety Systems,Severe,1500-6000,Safety mechanism,0.69,0.59
+Crash sensor replacement,Airbags & Safety Systems,Severe,1000-4000,Sensor system,0.65,0.55
+Parking sensor replacement,ADAS / Smart Features,Moderate,500-2500,Sensor replacement,0.78,0.71
+Radar recalibration,ADAS / Smart Features,Severe,1000-5000,Radar alignment,0.68,0.57
+Camera recalibration,ADAS / Smart Features,Severe,1200-4500,Vision system,0.71,0.61
+Lane assist module damage,ADAS / Smart Features,Severe,3000-12000,Driver assistance,0.64,0.53

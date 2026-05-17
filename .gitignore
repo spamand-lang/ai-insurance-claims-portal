@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.cache/
+
+# Build outputs
+dist/
+build/
+
+# Generated API client / zod schemas (run codegen to regenerate)
+lib/api-client-react/src/generated/
+lib/api-zod/src/generated/
+
+# Uploads (runtime data)
+artifacts/api-server/public/uploads/
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Replit internals
+.replit
+replit.md
+.replit-artifact/
+.breakpoints
+
+# OS
+.DS_Store
+Thumbs.db
